@@ -18,7 +18,7 @@ Trabalho no banco Bradesco desde fevereiro de 2022, atuando como estagiário no 
 
 ### Gustavo Ibara
 
-Trabalho na Engemon IT em um projeto interno no Banco Pan, atuando como estágiario Field e gestão de ativos. Possuo Inglês avançado além de cursos nas ferramentas do Microsoft Office, e nas linguagens: C, Html e Css.
+Trabalho na Engemon IT desde novembro de 2023, em um projeto interno no Banco Pan, atuando como estágiario Field e gestão de ativos. Possuo Inglês avançado além de cursos nas ferramentas do Microsoft Office, e nas linguagens: C, Html e Css.
 
 # **Resumo da proposta de tema de projeto do grupo:**
 Discutindo entre o melhor tema para realizamos o projeto, o tema escolhido foi: Compras de Passagens Aéreas.
