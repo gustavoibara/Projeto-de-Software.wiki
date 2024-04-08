@@ -25,7 +25,7 @@ Discutindo entre o melhor tema para realizamos o projeto, o tema escolhido foi: 
 
 Escolhendo esse tema, listamos os casos de uso que são mais convenientes:
 
-## 1 - Passageiro pesquisa os voos com data e destino;
+### 1 - Passageiro pesquisa os voos com data e destino;
 
 O passageiro inicia pesquisando voos com informações como data e destino. Isso permite que ele veja as opções disponíveis para o período desejado.
 
