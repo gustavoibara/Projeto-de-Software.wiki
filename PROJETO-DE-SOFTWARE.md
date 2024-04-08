@@ -1,11 +1,11 @@
 # **Projeto-de-Software-04N**
 ### Grupo 04N:
 
-Patrick Alves Gonçalves - 42214440 - 10409363
+**Patrick Alves Gonçalves** - 42214440 - 10409363
 
-Nicholas dos Santos Leal - 42210771 - 10409210
+**Nicholas dos Santos Leal** - 42210771 - 10409210
 
-Gustavo Ibara - 42210720 - 10389067
+**Gustavo Ibara** - 42210720 - 10389067
 
 # **Minicurrículos:**
 ### Patrick Gonçalves
