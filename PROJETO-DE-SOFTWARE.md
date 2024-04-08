@@ -1,4 +1,4 @@
-Projeto-de-Software-04N
+# **Projeto-de-Software-04N**
 Grupo 04N:
 
 Patrick Alves Gonçalves - 42214440 - 10409363
@@ -7,7 +7,7 @@ Nicholas dos Santos Leal - 42210771 - 10409210
 
 Gustavo Ibara - 42210720 - 10389067
 
-Minicurrículos:
+# **Minicurrículos:**
 Patrick Gonçalves
 
 Trabalho em uma empresa de contabilidade desde agosto de 2023 e trabalho no setor financeiro da empresa. Além disso, sou um estudante dedicado de programação. Possuo certificado de Excel avançado, programação em Java e tenho inglês avançado.
@@ -20,7 +20,7 @@ Gustavo Ibara
 
 Trabalho na Engemon IT em um projeto interno no Banco Pan, atuando como estágiario Field e gestão de ativos. Possuo Inglês avançado além de cursos nas ferramentas do Microsoft Office, e nas linguagens: C, Html e Css.
 
-Resumo da proposta de tema de projeto do grupo:
+# **Resumo da proposta de tema de projeto do grupo:**
 Discutindo entre o melhor tema para realizamos o projeto, o tema escolhido foi: Compras de Passagens Aéreas.
 
 Escolhendo esse tema, listamos os casos de uso que são mais convenientes:
